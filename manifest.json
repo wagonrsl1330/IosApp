@@ -1,0 +1,16 @@
+{
+  "short_name": "Flow",
+  "name": "Flow Expense Tracker",
+  "description": "A modern, responsive expense tracker application to manage income, expenses, and investments with detailed views and settings.",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#16a34a",
+  "background_color": "#f1f5f9"
+}

@@ -1,0 +1,17 @@
+{
+  "appId": "com.ionic.flow",
+  "appName": "Flow",
+	"bundledWebRuntime": false,
+  "webDir": "build",
+	"cordova": {},
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Keyboard": {
+      "resize": "body",
+      "style": "light",
+      "resizeOnFullScreen": true
+    }
+  }
+}
